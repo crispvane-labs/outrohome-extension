@@ -1,0 +1,12 @@
+# OutroHome for YouTube™ — Default Code Owners
+# Maintainer: OutroHome Contributors
+# License: MIT
+
+# Default owner for all files
+* @crispvane-labs/maintainers
+
+# Explicit review required for CI workflows, hooks, bootstrap scripts, and licence files
+/.github/ @crispvane-labs/maintainers
+/.githooks/ @crispvane-labs/maintainers
+/scripts/ @crispvane-labs/maintainers
+/LICENSE* @crispvane-labs/maintainers

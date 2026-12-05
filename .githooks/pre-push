@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# OutroHome for YouTube™ — Portable Pre-Push Hook Wrapper
+# Maintainer: OutroHome Contributors
+# License: MIT
+
+set -euo pipefail
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+exec python3 -B "$REPO_ROOT/scripts/git-hooks/pre-push" "$@"

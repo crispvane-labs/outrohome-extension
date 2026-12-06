@@ -4,8 +4,8 @@
 **Version:** `0.1.1`  
 **Manifest:** Chrome Extension Manifest V3  
 **License:** MIT (with Australian Consumer Law preservation notice)  
-**Chrome Web Store:** `[CHROME_WEB_STORE_URL]` *(configured in Chrome Web Store Developer Dashboard)*  
-**Privacy Policy:** [docs/PRIVACY.md](docs/PRIVACY.md) *(public policy URL `[PRIVACY_POLICY_URL]` configured in store dashboard)*
+**Privacy Policy:** [docs/PRIVACY.md](docs/PRIVACY.md)  
+**Legal Notice:** [NOTICE.md](NOTICE.md)
 
 **OutroHome for YouTube™** automatically returns you to a freshly loaded YouTube™ homepage after a watch-page video finishes naturally, helping break passive autoplay loops while protecting ads, Picture-in-Picture, modals/consent overlays, playlists, and active comment drafts.
 

@@ -79,3 +79,8 @@ Automated GitHub Actions CI (`.github/workflows/ci.yml`) pins actions to immutab
 - **Zero User & Developer PII:** Only six local boolean/numeric settings are stored via `chrome.storage.local`. Zero browsing history, video IDs, or personal identifiers are collected, stored, or transmitted. See [docs/PRIVACY.md](docs/PRIVACY.md).
 - **Australian & International Legal Compliance:** Designed to comply with Australian law (*Privacy Act 1988 (Cth)* & APPs, Australian Consumer Law under *Competition and Consumer Act 2010 (Cth)* Schedule 2, *Copyright Act 1968 (Cth)*, *Trade Marks Act 1995 (Cth)*, *Spam Act 2003 (Cth)*, *Online Safety Act 2021 (Cth)*, *Cyber Security Act 2024 (Cth)*) and international frameworks (EU/UK GDPR, ePrivacy, EU DSA, EU AI Act, CCPA/CPRA, COPPA, Singapore PDPA, Canada PIPEDA, Brazil LGPD, Japan APPI, WCAG 2.2 AA / EAA). See [docs/COMPLIANCE_CHECKLIST.md](docs/COMPLIANCE_CHECKLIST.md).
 - **Non-Affiliation:** OutroHome is an independent third-party utility maintained by **OutroHome Contributors** and is not affiliated with, endorsed by, or sponsored by Alphabet Inc., Google LLC, Google DeepMind, YouTube™, YouTube Studio™, Google Chrome™, Google Antigravity™, Gemini™, Google AdSense™, Google Ads™, Blogger™, Google Play™, or any other Alphabet product or subsidiary. See [docs/TRADEMARK_AND_IP_NOTICE.md](docs/TRADEMARK_AND_IP_NOTICE.md).
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
+- **Privacy Policy:** [https://www.crispvanelabs.com/outrohome-privacy](https://www.crispvanelabs.com/outrohome-privacy)

@@ -62,3 +62,8 @@ OutroHome is engineered to satisfy privacy, consumer, safety, and transparency o
 Support and privacy inquiries for **OutroHome for YouTube™** are handled via the verified publisher contact listed on the official Chrome Web Store listing (`[SUPPORT_EMAIL]`).
 
 In strict compliance with the Australian *Spam Act 2003 (Cth)* and international anti-spam laws, publisher contact channels are used solely to respond directly to user-initiated support or privacy inquiries and never to send unsolicited commercial electronic messages.
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
+- **Privacy Policy:** [https://www.crispvanelabs.com/outrohome-privacy](https://www.crispvanelabs.com/outrohome-privacy)
